@@ -1,7 +1,7 @@
 {
   "name": "@skyz-ops/baileys",
   "type": "module",
-  "version": "2.0.5",
+  "version": "2.0.7",
   "description": "WaBail — SkyZhee fork of Baileys: WhatsApp Web WebSocket library with merged extra socket layers (privacy, interop, GraphQL, message builder), sticker packs and SQLite auth state",
   "keywords": [
     "skyzhee",
@@ -49,7 +49,7 @@
     "async-mutex": "^0.5.0",
     "cache-manager": "^5.7.6",
     "chalk": "^4.1.2",
-    "libsignal": "github:skyz-ops/libsignal-node",
+    "libsignal": "github:tenka-san/libsignal-node",
     "long": "^5.0.0",
     "lru-cache": "^11.1.0",
     "music-metadata": "^11.12.3",
